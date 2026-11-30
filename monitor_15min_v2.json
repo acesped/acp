@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-11-30T03:10:43.084810+00:00",
+  "last_successful_query_utc": "2026-11-30T03:20:45.004358+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -1981,6 +1981,50 @@
           ]
         },
         "id": "us6000ue3p"
+      }
+    },
+    "us6000uee5": {
+      "first_seen_utc": "2026-11-30T03:20:45.004358+00:00",
+      "detection": "recent",
+      "event": {
+        "type": "Feature",
+        "properties": {
+          "mag": 7.4,
+          "place": "295 km ESE of Attu Station, Alaska",
+          "time": 1796008061480,
+          "updated": 1796008808423,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+          "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee5&format=geojson",
+          "felt": null,
+          "cdi": null,
+          "mmi": 5.976,
+          "alert": null,
+          "status": "reviewed",
+          "tsunami": 1,
+          "sig": 842,
+          "net": "us",
+          "code": "6000uee5",
+          "ids": ",attpaoox,us6000uee5,aka2026xrhoeg,",
+          "sources": ",at,us,ak,",
+          "types": ",impact-link,origin,phase-data,shakemap,",
+          "nst": 82,
+          "dmin": 0.901,
+          "rms": 1.42,
+          "gap": 37,
+          "magType": "mww",
+          "type": "earthquake",
+          "title": "M 7.4 - 295 km ESE of Attu Station, Alaska"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            177.1494,
+            51.7693,
+            10
+          ]
+        },
+        "id": "us6000uee5"
       }
     }
   }
