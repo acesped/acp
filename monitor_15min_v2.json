@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-11-30T13:40:42.334983+00:00",
+  "last_successful_query_utc": "2026-11-30T13:50:44.399518+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2113,6 +2113,50 @@
           ]
         },
         "id": "us6000uee7"
+      }
+    },
+    "pt26334002": {
+      "first_seen_utc": "2026-11-30T13:50:44.399518+00:00",
+      "detection": "recent",
+      "event": {
+        "type": "Feature",
+        "properties": {
+          "mag": 6.8,
+          "place": "8 km SW of Julián Grajales, Mexico",
+          "time": 1796045759000,
+          "updated": 1796046628540,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pt26334002",
+          "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pt26334002&format=geojson",
+          "felt": 2,
+          "cdi": 3.1,
+          "mmi": null,
+          "alert": null,
+          "status": "REVIEWED",
+          "tsunami": 1,
+          "sig": 712,
+          "net": "pt",
+          "code": "26334002",
+          "ids": ",pt26334002,attpbhs0,usauto6000uei4,",
+          "sources": ",pt,at,usauto,",
+          "types": ",dyfi,impact-link,internal-moment-tensor,internal-origin,origin,",
+          "nst": 37,
+          "dmin": null,
+          "rms": null,
+          "gap": 125.9999899200008,
+          "magType": "Mi",
+          "type": "earthquake",
+          "title": "M 6.8 - 8 km SW of Julián Grajales, Mexico"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -93.758,
+            16.367,
+            112.4
+          ]
+        },
+        "id": "pt26334002"
       }
     }
   }
