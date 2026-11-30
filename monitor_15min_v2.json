@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-11-30T17:30:48.846374+00:00",
+  "last_successful_query_utc": "2026-11-30T17:40:52.037495+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2166,9 +2166,9 @@
         "type": "Feature",
         "properties": {
           "mag": 6.8,
-          "place": "8 km WNW of Nuevo México, Mexico",
-          "time": 1796045761655,
-          "updated": 1796059278519,
+          "place": "4 km ESE of Nueva Palestina, Mexico",
+          "time": 1796045761024,
+          "updated": 1796060150040,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uei4&format=geojson",
@@ -2184,20 +2184,20 @@
           "ids": ",pt26334002,us6000uei4,attpbhs0,usauto6000uei4,",
           "sources": ",pt,us,at,usauto,",
           "types": ",dyfi,ground-failure,impact-link,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
-          "nst": 101,
-          "dmin": 1.337,
-          "rms": 1.1,
-          "gap": 42,
+          "nst": 214,
+          "dmin": 1.415,
+          "rms": 0.77,
+          "gap": 34,
           "magType": "mww",
           "type": "earthquake",
-          "title": "M 6.8 - 8 km WNW of Nuevo México, Mexico"
+          "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico"
         },
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -93.5133,
-            16.4862,
-            145.107
+            -93.598,
+            16.475,
+            138.61
           ]
         },
         "id": "us6000uei4"
