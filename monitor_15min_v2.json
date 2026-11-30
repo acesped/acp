@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-11-30T05:01:00.233730+00:00",
+  "last_successful_query_utc": "2026-11-30T05:10:42.272568+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -1992,7 +1992,7 @@
           "mag": 7.4,
           "place": "295 km ESE of Attu Station, Alaska",
           "time": 1796008061480,
-          "updated": 1796014299551,
+          "updated": 1796015227679,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee5&format=geojson",
@@ -2007,7 +2007,7 @@
           "code": "6000uee5",
           "ids": ",us6000uee5,attpaoox,aka2026xrhoeg,",
           "sources": ",us,at,ak,",
-          "types": ",dyfi,event-sequence,general-text,ground-failure,impact-link,losspager,moment-tensor,oaf,origin,phase-data,shakemap,",
+          "types": ",dyfi,event-sequence,finite-fault,general-text,ground-failure,impact-link,losspager,moment-tensor,oaf,origin,phase-data,shakemap,",
           "nst": 82,
           "dmin": 0.901,
           "rms": 1.42,
