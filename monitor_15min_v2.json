@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-01T04:50:44.617790+00:00",
+  "last_successful_query_utc": "2026-12-01T05:00:54.949345+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2168,11 +2168,11 @@
           "mag": 6.8,
           "place": "4 km ESE of Nueva Palestina, Mexico",
           "time": 1796045761024,
-          "updated": 1796092218933,
+          "updated": 1796100917042,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uei4&format=geojson",
-          "felt": 169,
+          "felt": 170,
           "cdi": 5.3,
           "mmi": 5.332,
           "alert": "green",
