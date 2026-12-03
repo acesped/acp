@@ -1,8 +1,8 @@
 {
-  "status": "posting",
+  "status": "published",
   "event_id": "aka2026xxljau",
+  "post_url": "https://x.com/i/web/status/2128448711881871813",
   "media_id": "2128448672207904768",
   "earthquake_time_utc": "2026-12-03T10:59:49.391000+00:00",
-  "started_at_utc": "2026-12-03T11:18:10.344819+00:00",
-  "attempts": 0
+  "published_at_utc": "2026-12-03T11:18:12.426153+00:00"
 }
