@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-05T06:10:36.633128+00:00",
+  "last_successful_query_utc": "2026-12-05T06:20:36.872453+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2255,14 +2255,14 @@
         "properties": {
           "mag": 6.4,
           "place": "Fiji region",
-          "time": 1796422557478,
-          "updated": 1796430204654,
+          "time": 1796422557515,
+          "updated": 1796451625577,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufsm&format=geojson",
           "felt": null,
           "cdi": null,
-          "mmi": 2.115,
+          "mmi": 2.128,
           "alert": "green",
           "status": "reviewed",
           "tsunami": 0,
@@ -2272,10 +2272,10 @@
           "ids": ",us6000ufsm,usauto6000ufsm,",
           "sources": ",us,usauto,",
           "types": ",ground-failure,internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
-          "nst": 81,
-          "dmin": 4.715,
-          "rms": 0.83,
-          "gap": 23,
+          "nst": 106,
+          "dmin": 4.611,
+          "rms": 0.98,
+          "gap": 20,
           "magType": "mww",
           "type": "earthquake",
           "title": "M 6.4 - Fiji region"
@@ -2283,9 +2283,9 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -179.5892,
-            -21.9251,
-            575.302
+            -179.6413,
+            -21.8333,
+            571
           ]
         },
         "id": "us6000ufsm"
@@ -2300,14 +2300,14 @@
           "mag": 6.1,
           "place": "southern East Pacific Rise",
           "time": 1796449775649,
-          "updated": 1796451000040,
+          "updated": 1796451525575,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufvn&format=geojson",
           "felt": null,
           "cdi": null,
-          "mmi": null,
-          "alert": null,
+          "mmi": 0,
+          "alert": "green",
           "status": "reviewed",
           "tsunami": 0,
           "sig": 572,
@@ -2315,7 +2315,7 @@
           "code": "6000ufvn",
           "ids": ",us6000ufvn,",
           "sources": ",us,",
-          "types": ",origin,phase-data,",
+          "types": ",losspager,origin,phase-data,shakemap,",
           "nst": 49,
           "dmin": 28.123,
           "rms": 1.27,
