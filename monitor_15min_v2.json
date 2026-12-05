@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-05T07:50:40.186186+00:00",
+  "last_successful_query_utc": "2026-12-05T08:00:45.484207+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2300,7 +2300,7 @@
           "mag": 6.1,
           "place": "southern East Pacific Rise",
           "time": 1796449775412,
-          "updated": 1796453539496,
+          "updated": 1796457284877,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufvn&format=geojson",
