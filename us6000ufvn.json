@@ -1,8 +1,8 @@
 {
-  "status": "posting",
+  "status": "published",
   "event_id": "us6000ufvn",
+  "post_url": "https://x.com/i/web/status/2129097360382783823",
   "media_id": "2129097330930356224",
   "earthquake_time_utc": "2026-12-05T05:49:35.649000+00:00",
-  "started_at_utc": "2026-12-05T06:15:40.970726+00:00",
-  "attempts": 0
+  "published_at_utc": "2026-12-05T06:15:42.274336+00:00"
 }
