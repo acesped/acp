@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-05T06:40:50.869954+00:00",
+  "last_successful_query_utc": "2026-12-05T06:50:41.678624+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2299,8 +2299,8 @@
         "properties": {
           "mag": 6.1,
           "place": "southern East Pacific Rise",
-          "time": 1796449775649,
-          "updated": 1796451525575,
+          "time": 1796449775412,
+          "updated": 1796453289416,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufvn&format=geojson",
@@ -2315,10 +2315,10 @@
           "code": "6000ufvn",
           "ids": ",us6000ufvn,",
           "sources": ",us,",
-          "types": ",losspager,origin,phase-data,shakemap,",
-          "nst": 49,
-          "dmin": 28.123,
-          "rms": 1.27,
+          "types": ",losspager,moment-tensor,origin,phase-data,shakemap,",
+          "nst": 71,
+          "dmin": 28.187,
+          "rms": 0.61,
           "gap": 75,
           "magType": "mww",
           "type": "earthquake",
@@ -2327,8 +2327,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -124.2773,
-            -56.1283,
+            -124.3657,
+            -56.0877,
             10
           ]
         },
