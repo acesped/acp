@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-18T13:01:02.283669+00:00",
+  "last_successful_query_utc": "2026-12-18T13:10:40.890126+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2333,6 +2333,50 @@
           ]
         },
         "id": "us6000ufvn"
+      }
+    },
+    "attq8rv9": {
+      "first_seen_utc": "2026-12-18T13:10:40.890126+00:00",
+      "detection": "recovered",
+      "event": {
+        "type": "Feature",
+        "properties": {
+          "mag": 7.2,
+          "place": "78 km E of Shikotan, Russia",
+          "time": 1797598485000,
+          "updated": 1797599199969,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
+          "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=attq8rv9&format=geojson",
+          "felt": null,
+          "cdi": null,
+          "mmi": null,
+          "alert": null,
+          "status": "automatic",
+          "tsunami": 1,
+          "sig": 798,
+          "net": "at",
+          "code": "tq8rv9",
+          "ids": ",attq8rv9,usauto7000u727,",
+          "sources": ",at,usauto,",
+          "types": ",impact-link,internal-moment-tensor,origin,",
+          "nst": 95,
+          "dmin": 0.01616968,
+          "rms": 1.47,
+          "gap": 13,
+          "magType": "mwp",
+          "type": "earthquake",
+          "title": "M 7.2 - 78 km E of Shikotan, Russia"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            147.7,
+            43.8,
+            65
+          ]
+        },
+        "id": "attq8rv9"
       }
     }
   }
