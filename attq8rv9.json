@@ -1,8 +1,8 @@
 {
-  "status": "posting",
+  "status": "published",
   "event_id": "attq8rv9",
+  "post_url": "https://x.com/i/web/status/2133913964316598415",
   "media_id": "2133913921773846528",
   "earthquake_time_utc": "2026-12-18T12:54:45+00:00",
-  "started_at_utc": "2026-12-18T13:15:08.618460+00:00",
-  "attempts": 0
+  "published_at_utc": "2026-12-18T13:15:10.180642+00:00"
 }
