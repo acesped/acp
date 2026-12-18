@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-18T13:50:38.177158+00:00",
+  "last_successful_query_utc": "2026-12-18T14:01:13.369304+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2386,19 +2386,19 @@
         "type": "Feature",
         "properties": {
           "mag": 7.1,
-          "place": "180 km NE of Nemuro, Japan",
+          "place": "East of Hokkaido, Japan",
           "time": 1797598485853,
-          "updated": 1797601616934,
+          "updated": 1797602307547,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
-          "felt": 11,
+          "felt": 18,
           "cdi": 4.1,
           "mmi": 6.622,
           "alert": "yellow",
           "status": "reviewed",
           "tsunami": 1,
-          "sig": 780,
+          "sig": 783,
           "net": "us",
           "code": "7000u727",
           "ids": ",attq8rv9,us7000u727,usauto7000u727,",
@@ -2410,7 +2410,7 @@
           "gap": 36,
           "magType": "mww",
           "type": "earthquake",
-          "title": "M 7.1 - 180 km NE of Nemuro, Japan"
+          "title": "M 7.1 - East of Hokkaido, Japan"
         },
         "geometry": {
           "type": "Point",
