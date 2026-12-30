@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-30T14:00:52.333594+00:00",
+  "last_successful_query_utc": "2026-12-30T14:10:38.220598+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2432,12 +2432,12 @@
           "mag": 6,
           "place": "50 km WNW of San Antonio de los Cobres, Argentina",
           "time": 1798636121538,
-          "updated": 1798637723645,
+          "updated": 1798639252756,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9d2&format=geojson",
-          "felt": null,
-          "cdi": null,
+          "felt": 1,
+          "cdi": 2.7,
           "mmi": 3.863,
           "alert": "green",
           "status": "reviewed",
@@ -2447,7 +2447,7 @@
           "code": "7000u9d2",
           "ids": ",us7000u9d2,usauto7000u9d2,attqv0ii,",
           "sources": ",us,usauto,at,",
-          "types": ",ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+          "types": ",dyfi,ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
           "nst": 79,
           "dmin": 1.671,
           "rms": 1.01,
