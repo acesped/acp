@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-31T07:20:51.254099+00:00",
+  "last_successful_query_utc": "2026-12-31T07:30:47.209280+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2432,11 +2432,11 @@
           "mag": 6,
           "place": "50 km WNW of San Antonio de los Cobres, Argentina",
           "time": 1798636121538,
-          "updated": 1798657162239,
+          "updated": 1798702012067,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9d2&format=geojson",
-          "felt": 5,
+          "felt": 6,
           "cdi": 2.7,
           "mmi": 3.863,
           "alert": "green",
