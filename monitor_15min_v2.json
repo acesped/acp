@@ -1,7 +1,7 @@
 {
   "version": "ACP-ALL-EVENTS-15MIN-PERSISTENT-v2",
   "monitoring_start_utc": "2026-10-08T10:53:06.343867+00:00",
-  "last_successful_query_utc": "2026-12-31T13:30:48.175153+00:00",
+  "last_successful_query_utc": "2026-12-31T13:40:44.784190+00:00",
   "events": {
     "us6000u13v": {
       "first_seen_utc": "2026-10-09T05:40:36.165963+00:00",
@@ -2476,11 +2476,11 @@
           "mag": 6,
           "place": "144 km S of Boyolangu, Indonesia",
           "time": 1798683420127,
-          "updated": 1798704723308,
+          "updated": 1798724352970,
           "tz": null,
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
           "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9hv&format=geojson",
-          "felt": 50,
+          "felt": 51,
           "cdi": 4.6,
           "mmi": 0,
           "alert": "green",
